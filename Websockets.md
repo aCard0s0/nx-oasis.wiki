@@ -1,0 +1,1 @@
+Explain how web sockets are structure in the project.
